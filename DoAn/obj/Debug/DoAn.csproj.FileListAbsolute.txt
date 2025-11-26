@@ -1,0 +1,10 @@
+D:\csdlpt\DoAn\DoAn\bin\Debug\DoAn.exe
+D:\csdlpt\DoAn\DoAn\bin\Debug\DoAn.pdb
+D:\csdlpt\DoAn\DoAn\bin\Debug\DoAn.exe.config
+D:\csdlpt\DoAn\DoAn\obj\Debug\DoAn.csproj.AssemblyReference.cache
+D:\csdlpt\DoAn\DoAn\obj\Debug\DoAn.Properties.Resources.resources
+D:\csdlpt\DoAn\DoAn\obj\Debug\DoAn.csproj.GenerateResource.cache
+D:\csdlpt\DoAn\DoAn\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+D:\csdlpt\DoAn\DoAn\obj\Debug\DoAn.exe
+D:\csdlpt\DoAn\DoAn\obj\Debug\DoAn.pdb
+D:\csdlpt\DoAn\DoAn\obj\Debug\DoAn.exe.config
